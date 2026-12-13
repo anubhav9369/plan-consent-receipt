@@ -1,0 +1,1 @@
+{"id":"email-weekly-summary","steps":[{"id":"read_inbox","read_only":true},{"id":"draft_reply"},{"id":"send_email","irreversible":true}]}

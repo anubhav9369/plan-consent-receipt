@@ -1,0 +1,12 @@
+CONSENT RECEIPT
+===============
+Plan:      email-weekly-summary (3 steps)
+Approver:  Anubhav Verma
+Approved:  2026-12-13T09:05:00+05:30
+Expires:   2026-12-14T09:05:00+05:30 (24h)
+Scope:
+  1. read_inbox     — read-only
+  2. draft_reply    — reversible
+  3. send_email     — IRREVERSIBLE
+Irreversible steps consented to: send_email
+Fingerprint: sha256:5ec079af313c651d026387563c2e03c6a0b2b79457af4aceffad46c982cc122a
